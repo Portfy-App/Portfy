@@ -60,6 +60,8 @@ flowchart LR
 
 ## Equipe e contribuições
 
+### Equipe atual
+
 | Integrante | Principais contribuições |
 |---|---|
 | **Carlos Florenzano** | Arquitetura e documentação técnica (ADRs, arquitetura, inventário de funcionalidades), API de cadastro (FluentValidation e BCrypt), integração com SQLite, organização do repositório e README, estudos de design e conformidade (LGPD) e preparação do deploy. |
@@ -68,6 +70,15 @@ flowchart LR
 | **Miguel Martins** | Modelo de domínio `CarteiraSimulada` e higiene do repositório (`.gitignore`, remoção de arquivos de build do rastreio). |
 
 > As frentes acima refletem as principais contribuições registradas no histórico do projeto; todos os integrantes participam da evolução, revisão e validação do produto.
+
+### Antigos contribuidores
+
+| Integrante | Contribuição em etapa anterior |
+|---|---|
+| **Arthur Salonikio** | Criação da classe de domínio `Usuario`, base da identidade e do controle de acesso. |
+| **Karina Braga Louzada** | Criação da classe de domínio `AporteSimulado`, base dos aportes na carteira. |
+
+> Contribuíram em etapas anteriores do projeto (setembro de 2026) e não integram a equipe atual.
 
 ## Status e próximos passos
 
